@@ -1,0 +1,9 @@
+torch>=2.2.0
+transformers>=4.40.0
+peft>=0.10.0
+accelerate>=0.30.0
+onnx>=1.16.0
+onnxscript
+onnxruntime-gpu
+triton
+numpy
